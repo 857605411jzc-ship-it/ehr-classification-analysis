@@ -1,0 +1,11 @@
+{
+  "title": "EHR classification analysis",
+  "creators": [
+    {
+      "name": "857605411jzc-ship-it"
+    }
+  ],
+  "description": "Python and SQL code for comparing electronic health record classifications.",
+  "license": "MIT",
+  "upload_type": "software"
+}
